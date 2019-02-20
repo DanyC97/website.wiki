@@ -29,6 +29,12 @@ https://kubernetes.io/docs/tasks/administer-cluster/static-pod/ => wget the spec
 https://kubernetes.io/docs/tasks/administer-cluster/storage-object-in-use-protection/
 
 # Inject Data chapter
+https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/
+
+https://kubernetes.io/docs/tasks/inject-data-application/podpreset/
+
+# Run Applications
+
 
 
 
