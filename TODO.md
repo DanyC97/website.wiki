@@ -71,8 +71,34 @@ https://kubernetes.io/docs/tasks/access-application-cluster/configure-cloud-prov
 
 https://kubernetes.io/docs/tasks/access-application-cluster/ingress-minikube/#yaml  => fix this page, there are few things in 
 
-# Application Introspection and Debugging
+# Monitor, Log, and debug  => fix the title
+https://kubernetes.io/docs/tasks/debug-application-cluster/audit/
 
+https://kubernetes.io/docs/tasks/debug-application-cluster/debug-pod-replication-controller/
+change 
+> kubectl get nodes -o yaml | grep '\sname\|cpu\|memory'
+
+to
+> kubectl get nodes -o yaml | egrep '\sname:|cpu:|memory:'
+
+https://kubernetes.io/docs/tasks/debug-application-cluster/debug-service/  
+
+https://kubernetes.io/docs/tasks/debug-application-cluster/debug-service/  => add note header. Fix the convention by removing `If` and turn it into a bullet box 
+
+also turn each q on its own line
+> Is the port you are trying to access in spec.ports[]? Is the targetPort correct for your Pods (many Pods choose to use a different port than the Service)? If you meant it to be a numeric port, is it a number (9376) or a string “9376”? If you meant it to be a named port, do your Pods expose a port with the same name? Is the port’s protocol the same as the Pod’s?
+
+https://kubernetes.io/docs/tasks/debug-application-cluster/crictl/ => can we move to yaml spec rather than json ? 
+
+https://kubernetes.io/docs/tasks/debug-application-cluster/debug-cluster/  => add the log file path inside `` to improve visibility
+
+# Extend K8
+https://kubernetes.io/docs/tasks/access-kubernetes-api/custom-resources/custom-resource-definitions/  => add urls/ move files into examples dir etc
+
+https://kubernetes.io/docs/tasks/access-kubernetes-api/custom-resources/custom-resource-definition-versioning/
+
+# TLS
+https://kubernetes.io/docs/tasks/tls/managing-tls-in-a-cluster/ -> moves files into examples dir
 
 
 
